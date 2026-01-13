@@ -1,0 +1,111 @@
+.authWrap{
+  min-height: 100vh;
+  display:grid;
+  place-items:center;
+  padding: 18px;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.authCard{
+  width: 100%;
+  max-width: 440px;
+  background:#fff;
+  border:1px solid rgba(15,23,42,.10);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 20px 60px rgba(2,6,23,.10);
+}
+
+.authTitle{
+  margin: 0 0 6px;
+  font-weight: 1000;
+  color:#0f172a;
+}
+
+.authSub{
+  margin: 0 0 14px;
+  color:#475569;
+  font-weight: 600;
+  font-size: 13.5px;
+}
+
+.demoBox{
+  border:1px dashed rgba(99,102,241,.40);
+  background: rgba(99,102,241,.06);
+  padding: 10px 12px;
+  border-radius: 14px;
+  color:#0f172a;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.authErr{
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(239,68,68,.10);
+  border: 1px solid rgba(239,68,68,.25);
+  color:#991b1b;
+  font-weight: 900;
+}
+
+.authForm{
+  display:grid;
+  gap: 10px;
+}
+
+.authLabel{
+  font-weight: 900;
+  color:#0f172a;
+  font-size: 13px;
+}
+
+.authInput{
+  width:100%;
+  padding: 11px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(15,23,42,.12);
+  outline: none;
+  font-weight: 700;
+}
+.authInput:focus{
+  border-color: rgba(99,102,241,.55);
+  box-shadow: 0 0 0 4px rgba(99,102,241,.14);
+}
+
+.authBtn{
+  border:none;
+  cursor:pointer;
+  border-radius: 14px;
+  padding: 12px 12px;
+  font-weight: 1000;
+  background: #0f172a;
+  color:#fff;
+}
+.authBtn:disabled{ opacity:.7; cursor:not-allowed; }
+.authBtn.danger{ background: #b91c1c; }
+
+/* profile */
+.profileCard{
+  display:flex;
+  gap: 12px;
+  align-items:center;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(15,23,42,.10);
+  background: rgba(2,6,23,.02);
+  margin: 12px 0 14px;
+}
+
+.avatar{
+  width: 44px; height: 44px;
+  border-radius: 16px;
+  display:grid; place-items:center;
+  background: rgba(99,102,241,.12);
+  border:1px solid rgba(99,102,241,.20);
+}
+
+.pName{ font-weight: 1000; color:#0f172a; }
+.pMeta{ font-weight: 700; color:#64748b; font-size: 13px; margin-top:2px; }
+.pRole{ font-weight: 900; color:#334155; font-size: 13px; margin-top:4px; }
